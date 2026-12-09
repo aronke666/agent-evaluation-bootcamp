@@ -1,0 +1,14 @@
+[project]
+name = "refund-agent-eval"
+version = "0.1.0"
+description = "电商退款智能体 + DeepEval 七指标评估流水线（《AI Agent 评估实战》配套源码）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.0",
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "langgraph>=1.0",
+    "deepeval[inspect]>=3.0",
+    "langchain-deepseek>=1.1.1",
+]
